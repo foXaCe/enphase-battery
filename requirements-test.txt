@@ -6,4 +6,5 @@ pytest-cov==7.1.0
 # pytest-homeassistant-custom-component >= 0.13.341 (ClientResponse now requires a
 # stream_writer keyword). 0.13.340 is the last release pinned to Home Assistant 2026.6.x.
 pytest-homeassistant-custom-component==0.13.340
+habluetooth<10  # 10.x drops recover_adapter, still patched by the test plugin
 aioresponses>=0.7.9
