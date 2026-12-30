@@ -13,3 +13,9 @@ updates:
       interval: "weekly"
     commit-message:
       prefix: "deps"
+    ignore:
+      # habluetooth 10 drops recover_adapter, which the Home Assistant test
+      # plugin still patches; every test fails with it. Remove once the plugin
+      # supports it.
+      - dependency-name: "habluetooth"
+        versions: [">=10"]
